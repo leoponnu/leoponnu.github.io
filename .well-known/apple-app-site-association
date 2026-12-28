@@ -3,7 +3,8 @@
     "details": [
       {
         "appIDs": [
-          "TEAMID.com.study.noz.auth.auth03"
+          "TEAMID.com.study.noz.auth.auth03",
+          "TEAMID.dev.leoponnu.app.authapp"
         ],
         "components": [
           {
@@ -16,7 +17,8 @@
   },
   "webcredentials": {
     "apps": [
-      "TEAMID.com.study.noz.auth.auth03"
+      "TEAMID.com.study.noz.auth.auth03",
+      "TEAMID.dev.leoponnu.app.authapp"
     ]
   }
 }
