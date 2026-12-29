@@ -21,7 +21,8 @@
       "namespace": "android_app",
       "package_name": "dev.leoponnu.app.authapp",
       "sha256_cert_fingerprints": [
-        "E2:68:B4:A3:6A:83:16:A1:11:9A:2F:B8:E0:94:86:BF:94:A8:D2:28:02:71:A4:8B:4F:C0:83:6F:EE:BE:4D:85"
+        "E2:68:B4:A3:6A:83:16:A1:11:9A:2F:B8:E0:94:86:BF:94:A8:D2:28:02:71:A4:8B:4F:C0:83:6F:EE:BE:4D:85",
+        "1E:6F:20:4F:E6:32:C0:1B:98:4E:59:84:D1:D6:87:E8:A7:BA:B8:C1:57:C3:B4:CB:F4:3E:C2:54:5E:4C:9D:B7"
       ]
     }
   }
