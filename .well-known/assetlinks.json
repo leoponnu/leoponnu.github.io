@@ -28,5 +28,17 @@
         "79:B4:8F:9D:FD:B3:D0:05:86:29:A7:B3:25:B2:38:74:6A:E8:AF:AC:29:81:72:A8:7D:C1:E5:5C:45:E4:FC:E9"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "dev.leoponnu.app.authapp.oidc",
+      "sha256_cert_fingerprints": [
+        "1E:6F:20:4F:E6:32:C0:1B:98:4E:59:84:D1:D6:87:E8:A7:BA:B8:C1:57:C3:B4:CB:F4:3E:C2:54:5E:4C:9D:B7"
+      ]
+    }
   }
 ]
